@@ -51,7 +51,6 @@ public class Book extends Publiser implements Concession
 		System.out.println("-----------------------------------------");
 		System.out.println("Book Detail is");
 		System.out.println("Title            : " + booktitle);
-		System.out.println("Title            : " + booktitle);
 		System.out.println("ISBN number      : " + ISBNnumber);
 		System.out.println("Pages            : " + pages);
 		System.out.println("Price            : " + price);
